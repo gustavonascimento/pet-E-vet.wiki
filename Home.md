@@ -3,7 +3,7 @@
 ##Desenho de Software - Universidade de Brasília
 ##2/2016
 
-Projeto desenvolvido dentro da disciplina de Desenho de Software, ministrada pela professora Milene Serrano, para solucionar o problema de gestão da clínica veterinária VidaVet
+Projeto desenvolvido dentro da disciplina de Desenho de Software, ministrada pela professora Milene Serrano, para solucionar o problema de gestão da clínica veterinária VidaVet.
 
 ### Membros
 
