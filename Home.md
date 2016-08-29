@@ -1,3 +1,5 @@
+![](http://i.imgur.com/uakpKeT.png)
+
 ### Membros
 
 Aluno | Matrícula
