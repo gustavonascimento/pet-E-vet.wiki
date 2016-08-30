@@ -10,5 +10,5 @@ Projeto desenvolvido dentro da disciplina de Desenho de Software, ministrada pel
 Aluno | Matrícula
 --------- | ------:
 Gustavo Moreira Nascimento Araujo|11/0061250
-Rafael Rabetti|
-Rudimar| 
+Rafael dos Santos Rabetti|13/0016560 
+Rudmar| 
