@@ -5,7 +5,7 @@
 | Data  | Versão | Descrição                       | Responsável    |
 |-------|--------|---------------------------------|----------------|
 | 15/08 | 1.0    | Concepção do documento          | Gustavo Moreira |
-| 16/08 | 1.1    | Desenvolvimento  dos tópicos    | Gustavo Moreira |
+| 16/08 | 1.1    | Desenvolvimento  dos tópicos    | Gustavo Moreira, Rafael Rabetti |
 
 ###Sumário
 
@@ -21,9 +21,21 @@
 
 >[3.1 Resumo dos Envolvidos](#31-resumo-dos-envolvidos)
 
->[3.2 Tecnologias De Comunicação](#32-tecnologias-de-comunicação)
+>[3.2 Resumo dos Usuários](#32-resumo-dos-usuários)
 
->[3.3 Comunicação Externa](#33-comunicação-externa)
+>[3.3 Ambiente do Usuário](#33-ambiente-do-usuário)
+
+>[3.4 Principais Necessidades dos Usuários ou dos Envolvidos](#34-principais-necessidades-dos-usuários-ou-dos-envolvidos)
+
+>[3.5 Características](#35-características)
+
+>[3.6 Alternativas e Concorrência](#36-alternativas-e-concorrência)
+
+>[3.6.1 Excel](#361-excel)
+
+>[3.6.2 VetWork](#36-vetwork)
+
+
 
 ##1. Introdução
 
@@ -31,7 +43,7 @@ Esse documento tem por objetivo apresentar os problemas, necessidades, caracter�
 
 ##2. Posicionamento
 
-##2.1 Descrição do Problema
+###2.1 Descrição do Problema
 
 | ID                    | PB 1                                                                             |
 |-----------------------|----------------------------------------------------------------------------------|
@@ -54,7 +66,7 @@ Esse documento tem por objetivo apresentar os problemas, necessidades, caracter�
 | Cujo impacto é        | Má visibilidade do que e quanto está sendo cobrado por produtos, serviços e taxas.               |
 | Uma boa solução seria | Melhorar visibilidade do preço de cada produto e serviço.                                        |
 
-##2.2 Sentença de Posição do Produto
+###2.2 Sentença de Posição do Produto
 
 | Para                | Proprietários da VidaVet                                                                                                                                                     |
 |---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -66,9 +78,62 @@ Esse documento tem por objetivo apresentar os problemas, necessidades, caracter�
 
 ##3. Descrições dos Envolvidos e dos Usuários
 
-        	Nesta seção do documento, pretende-se apresentar os envolvidos e os usuários que farão a interação com a solução aqui descrita. Além disso, haverá uma apresentação geral sobre os papéis de cada envolvido, bem como uma descrição do mesmo.
-        	Dessa forma, pretende-se estabelecer de forma clara quem é o beneficiado da aplicação, além de todos os envolvidos que não serão usuários diretos do sistema, mas que serão afetados pelo mesmo.
+Nesta seção do documento, pretende-se apresentar os envolvidos e os usuários que farão a interação com a solução aqui descrita. Além disso, haverá uma apresentação geral sobre os papéis de cada envolvido, bem como uma descrição do mesmo.
 
-##3.1 Resumo dos Envolvidos
+Dessa forma, pretende-se estabelecer de forma clara quem é o beneficiado da aplicação, além de todos os envolvidos que não serão usuários diretos do sistema, mas que serão afetados pelo mesmo.
 
+###3.1 Resumo dos Envolvidos
+
+| Nome                        | Descrição                                                                    | Responsabilidades                                                                                                                                       |
+|-----------------------------|------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Equipe de Desenvolvimento   | Estudantes da Universidade de Brasília, da disciplina de Desenho de Software | Desenvolver o processo e aplicá-lo com o cliente VidaVet                                                                                                |
+| Lucas Raya e Laura Caglioni | Proprietários da VidaVet                                                     | Auxiliar e validar a equipe de desenvolvimento na tarefa de desenvolver o software em todas as suas fases, e ao final de seu desenvolvimento, testá-lo. |
+| Clientes                    | Clientes da VidaVet                                                          | .........                                                                                                                                               |
+| Milene Serrano              | Orientadora do projeto                                                       | Monitorar e avaliar tanto o processo, quanto o produto                                                                                                  |
+
+###3.2 Resumo dos Usuários
+
+| Nome                     | Descrição                           | Responsabilidades                                                                                                                                                                                                   |
+|--------------------------|-------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Proprietários da VidaVet | Usuários responsáveis pelo produto. | No sistema, os proprietários serão os administradores, podendo assim cadastrar clientes, animais e funcionários. Marcar consultas, atribuir consultas a funcionários e cadastrar os preços de serviços ou produtos. |
+
+###3.3 Ambiente do Usuário
+
+O software será implementado via web, sendo portanto possível a utilização pelos navegadores mais difundidos do mercado, entre eles:
+* Google Chrome
+* Internet Explorer 9 ou superior
+* Microsoft Edge
+* Mozilla Firefox
+* Safari
+
+###3.4 Principais Necessidades dos Usuários ou dos Envolvidos
+
+| ID   | Necessidade                                                          | Prioridade | Preocupações                                                                                    | Solução Atual     | Soluções Propostas                                                                                                                   |
+|------|----------------------------------------------------------------------|------------|-------------------------------------------------------------------------------------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------------------|
+| NE01 | Controlar o horário das consultas e funcionários. disponíveis (PB01) | Alta       | Perda de confiabilidade na consultas marcadas                                                   | Agenda manuscrita | Um sistema capaz de marcar consultas e verificar quais funcionários estão disponíveis para realizá-las                               |
+| NE02 | Controlar perfis de clientes e de seus respectivos animais. (PB02)   | Alta       | Falta de controle de clientes, resultando em uma gestão não eficiente de clientes e pagamentos. | Agenda manuscrita | Um sistema capaz de cadastrar clientes e animais, vincular o animal ao seu cliente e identificar os débitos dos clientes.            |
+| NE03 | Controlar o custo dos,produtos e serviços oferecidos. (PB03)         | Alta       | A cobrança indevida de um produto ou serviço.                                                   | Agenda Manuscrita | Um sistema capaz de atribuir um preço aos produtos ou serviços oferecidos, além de vincular a cobrança à seu cliente correspondente. |
+
+###3.5 Características
+
+| ID   | Características                                                                            |
+|------|--------------------------------------------------------------------------------------------|
+| CA01 | O sistema será capaz de agendar consultas em um calendário. (NE01)                         |
+| CA02 | O sistema será capaz de atribuir um funcionário para determinada consulta agendada. (NE01) |
+| CA03 | O sistema será capaz de cadastrar clientes e seus respectivos animais. (NE02)              |
+| CA04 | O sistema será capaz de identificar os débitos de cada cliente. (NE02)                     |
+| CA05 | O sistema terá uma tabela de preços atribuídos a cada produto e serviço oferecido. (NE03)  |
+| CA06 | O sistema será capaz de atribuir uma cobrança pelo serviço prestado à um cliente. (NE03)   |
+
+###3.6 Alternativas e Concorrência
+
+####3.6.1 Excel
+Um software que permite a visualização e organização de dados, contendo ainda várias funções para serem utilizadas em cálculos, como por exemplo no cálculo do fluxo de caixa.
+
+####3.6.2 VetWork
+Software para gestão de clínicas veterinárias desenvolvida pela Totvs, porém essa solução consiste em uma solução paga.
+
+##4. Visão Geral do Produto
+
+###4.1 Perspectiva do Produto
 
