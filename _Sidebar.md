@@ -1,7 +1,7 @@
 [Folha de estilo]()
 
 ### Iniciação
-[Docuemnto de Visão]()
+[Documento de Visão]()
 
 [Modelo de Casos de Uso]()
 
