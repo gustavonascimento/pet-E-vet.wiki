@@ -31,9 +31,18 @@
 
 >[3.6 Alternativas e Concorrência](#36-alternativas-e-concorrência)
 
->[3.6.1 Excel](#361-excel)
+>>[3.6.1 Excel](#361-excel)
 
->[3.6.2 VetWork](#36-vetwork)
+>>[3.6.2 VetWork](#362-vetwork)
+
+[4 Visão Geral do Produto](#4-visão-geral-do-produto)
+
+>[4.1 Perspectiva do Produto](#41-perspectiva-do-produto)
+
+>[4.2 Suposições e Dependências](#42-suposições-e-dependências)
+
+[5 Recursos do Produto](#5-recursos-do-produto)
+
 
 
 
@@ -136,4 +145,22 @@ Software para gestão de clínicas veterinárias desenvolvida pela Totvs, porém
 ##4. Visão Geral do Produto
 
 ###4.1 Perspectiva do Produto
+O sistema deverá auxiliar na gestão e no controle de uma clínica veterinária que reportou problemas na agendamento de consultas, controle de donos e animais. Além de facilitar a visualização dos valores cobrados por serviços prestados e produtos vendidos.
+
+A interface do sistema deve ser intuitiva e ergonômica para que qualquer um que possa ter contato com o sistema, seja dono ou funcionário consiga tenha acesso as funcionalidades de maneira simples, sempre aliado a segurança, o sistema deve também mitigar o acesso de pessoas mal-intencionadas possam prejudicar funcionários, donos ou outros usuários cadastrados.
+
+###4.2 Suposições e Dependências
+
+Por se tratar de um sistema web, algumas dependências devem ser atingidas para que o mesmo funcione corretamente:
+* Dispositivo eletrônico com software de browser;
+* Disponibilidade de servidores;
+* Acesso à internet.
+
+##5 Recursos do Produto
+
+O software Pet e-Vet consta com as seguintes funcionalidades:
+1. 	Gerenciamento de clientes: Esta funcionalidade permite a concepção e uma eventual edição dos clientes da clínica veterinária, para assim os animais podem ser atribuídos aos seus clientes.
+2. 	Gerenciamento de animais: Esta funcionalidade visa a concepção e manutenção dos animais, permitindo que eles possam dispor de consultas, vacinas e produtos específicos.
+3. 	Agendamento de horário: O sistema possui uma funcionalidade para atribuir consultas a horários livres da agenda de seus funcionários.
+4. 	Gerenciamento de produtos e serviços: Esta funcionalidade permite a concepção e manutenção dos preços e descrições dos produtos e serviços oferecidos pela VidaVet.
 
