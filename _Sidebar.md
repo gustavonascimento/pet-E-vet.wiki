@@ -7,7 +7,7 @@
 
 [Especificação Suplementar]()
 
-[Glossário]()
+[Glossário](https://github.com/gustavonascimento/pet-E-vet/wiki/Gloss%C3%A1rio)
 
 [Regras de Negócio]()
 
