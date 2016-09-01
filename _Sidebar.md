@@ -5,7 +5,7 @@
 
 [Modelo de Casos de Uso]()
 
-[Especificação Suplementar]()
+[Especificação Suplementar](https://github.com/gustavonascimento/pet-E-vet/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
 [Glossário](https://github.com/gustavonascimento/pet-E-vet/wiki/Gloss%C3%A1rio)
 
