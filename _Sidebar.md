@@ -9,7 +9,7 @@
 
 [Glossário](https://github.com/gustavonascimento/pet-E-vet/wiki/Gloss%C3%A1rio)
 
-[Regras de Negócio]()
+[Regras de Negócio](https://github.com/gustavonascimento/pet-E-vet/wiki/Regras-de-Neg%C3%B3cio)
 
 [Plano da Iteração]()
 
