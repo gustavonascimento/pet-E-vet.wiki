@@ -11,4 +11,4 @@ Aluno | Matrícula
 --------- | ------:
 Gustavo Moreira Nascimento Araujo|11/0061250
 Rafael dos Santos Rabetti|13/0016560 
-Rudmar| 
+Rudmar|15/0147821
