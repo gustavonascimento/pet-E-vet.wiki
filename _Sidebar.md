@@ -4,8 +4,6 @@
 
 >>[Folha de estilo](https://github.com/gustavonascimento/pet-E-vet/wiki/Folha-de-Estilo)
 
->>[Plano da Iteração]()
-
 >>[Glossário](https://github.com/gustavonascimento/pet-E-vet/wiki/Gloss%C3%A1rio)
 
 >>[Regras de Negócio](https://github.com/gustavonascimento/pet-E-vet/wiki/Regras-de-Neg%C3%B3cio)
@@ -20,4 +18,6 @@
 
 >>[Contrato de Operações](https://github.com/gustavonascimento/pet-E-vet/wiki/Contrato-de-Operações)
 
+>> Gerência de Projeto
 
+>>[Plano da Iteração 1]()
