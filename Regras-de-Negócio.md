@@ -4,7 +4,7 @@
 ###Histórico de Versões 
 | Data  | Versão | Descrição                       | Responsável    |
 |-------|--------|---------------------------------|----------------|
-| | 1.0    | Concepção do documento          | Rudmar |
+| 19/08| 1.0    | Concepção do documento          | Rudmar |
 
 ## 1. Introdução
 
