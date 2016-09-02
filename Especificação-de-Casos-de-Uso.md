@@ -24,7 +24,7 @@
 
 [2. CASO DE USO UC02 - MANTER FUNCIONÁRIO](#2-UC02)
 
-## **1.CASO DE USO UC01 - MANTER CLIENTE**
+## **1. CASO DE USO UC01 - MANTER CLIENTE**
 
 **Descrição:**
 
@@ -103,7 +103,7 @@ A tabela a seguir apresenta os campos e suas respectivas validações.
 Ao final do caso de uso, a lista de clientes é alterada de acordo com a ação realizada.
 
 
-## **CASO DE USO UC02 - MANTER FUNCIONÁRIO**
+## **2. CASO DE USO UC02 - MANTER FUNCIONÁRIO**
 
 **Descrição:**
 
