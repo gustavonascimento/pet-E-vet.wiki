@@ -18,6 +18,8 @@
 
 >>[Contrato de Operações](https://github.com/gustavonascimento/pet-E-vet/wiki/Contrato-de-Operações)
 
+>>[Diagrama de Classes](https://uploaddeimagens.com.br/imagens/diagrama_de_classe_2-0-jpg)
+
 >>### Gerência de Projeto
 
 >>[Plano da Iteração 1]()
