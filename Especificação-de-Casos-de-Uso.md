@@ -16,6 +16,8 @@
 
 [3. CASO DE USO UC03 - MANTER ANIMAL](#3-caso-de-uso-uc03---manter-animal)
 
+[4. CASO DE USO UC04 - VISUALIZAR CONSULTAS]()
+
 ## **1. CASO DE USO UC01 - MANTER CLIENTE**
 
 **Descrição:**
@@ -240,3 +242,59 @@ A tabela a seguir apresenta os campos e suas respectivas validações.
 **Pós-condições:**
 
 Ao final do caso de uso, a lista de animais é alterada de acordo com a ação realizada.
+
+## **4.CASO DE USO UC04 - VISUALIZAR CONSULTAS**
+
+**Descrição:**
+
+Este caso de uso permite o administrador ter uma visão geral de todas as consultas marcadas, de forma cronológica.	
+
+**Ator principal:**
+
+Administrador.
+
+**Pré-condições:**
+
+Para realizar esse caso de uso, é necessário que o administrador esteja devidamente identificado.
+
+**Fluxo Principal:**
+
+1. É apresentado ao administrador uma visão geral das consultas e suas respectivas características e a opção de marcar uma consulta nova. **(RN01)(PE01)**
+2. O administrador seleciona a consulta a qual ele deseja visualizar com mais detalhes.
+3. A consulta é apresentada com mais detalhes. **(RN02)**
+4. É apresentado ao administrador a opção de marcar ou desmarcar a consulta. **(PE01)(PE02)**
+5. Caso de uso é encerrado.
+
+**Regras de Negócio:**
+
+**RN01 - Modelo de visualização das consultas:**
+
+As consultas são mostradas em ordem cronológica, ou seja, organizadas de acordo com a data e horário em que foram marcadas. Nessa visualização são mostrados os seguintes itens:
+
+* Data
+* Horário
+* Cliente
+	
+**RN02 - Detalhes de uma consulta:**
+
+Quando o administrador selecionar a consulta para visualizá-la com mais detalhes, os seguintes itens são mostrados:
+
+* Data
+* Horário
+* Nome do cliente
+* Telefone do cliente
+* Animal
+
+**Pontos de extensão:**
+
+**PE01 - Marcar Consulta:**
+
+No passo 1 do fluxo principal, pode ser estendido o caso de uso “Marcar Consulta” para permitir ao administrador marcar uma consulta e assim adiocioná-la na visualização cronológica.
+
+**PE02 - Desmarcar Consulta:**
+
+No passo 4 do fluxo principal, pode ser estendido o caso de uso “Desmarcar Consulta” para permitir ao administrador a remoção da mesma se o cliente desejar.
+
+**Pós-condições:**
+
+Não se aplicam.
