@@ -1,4 +1,4 @@
-##Documento de Visão
+##Regras de Negócio
 ##Versão <1.0>
 
 ###Histórico de Versões 
