@@ -18,8 +18,13 @@
 | 16/08 | 1.1    | Desenvolvimento  dos tópicos    | Gustavo Moreira, Rafael Rabetti |
 | 17/08 | 1.2    | Finalização do documento        | Rafael Rabetti |
 
+###Sumário
 
-## **CASO DE USO UC01 - MANTER CLIENTE**
+[1. CASO DE USO UC01 - MANTER CLIENTE](#1-UC01)
+
+[2. CASO DE USO UC02 - MANTER FUNCIONÁRIO](#2-UC02)
+
+## **1.CASO DE USO UC01 - MANTER CLIENTE**
 
 **Descrição:**
 
