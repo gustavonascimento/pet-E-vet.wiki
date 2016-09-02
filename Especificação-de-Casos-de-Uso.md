@@ -18,9 +18,9 @@
 
 [4. CASO DE USO UC04 - VISUALIZAR CONSULTAS](#4-caso-de-uso-uc04---visualizar-consultas)
 
-[5. CASO DE USO UC05 - MARCAR CONSULTA](#-5caso-de-uso-uc05---marcar-consulta)
+[5. CASO DE USO UC05 - MARCAR CONSULTA](#5-caso-de-uso-uc05---marcar-consulta)
 
-[6. CASO DE USO UC06 - DESMARCAR CONSULTA]()
+[6. CASO DE USO UC06 - DESMARCAR CONSULTA](#6-caso-de-uso-uc06---desmarcar-consulta)
 
 ## **1. CASO DE USO UC01 - MANTER CLIENTE**
 
