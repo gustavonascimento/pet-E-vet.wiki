@@ -24,7 +24,7 @@
 
 [7. CASO DE USO UC07 - REALIZAR CONSULTA](#7-caso-de-uso-uc07---realizar-consulta)
 
-[8. CASO DE USO UC08 - REALIZAR EXAME]()
+[8. CASO DE USO UC08 - REALIZAR EXAME](#8-caso-de-uso-uc08---realizar-exame)
 
 ## **1. CASO DE USO UC01 - MANTER CLIENTE**
 
@@ -441,11 +441,11 @@ A tabela a seguir apresenta os campos e suas respectivas validações.
 | Exame complementar   |      -     |           Hemograma, ultrassom, bioquímicos, etc.           | Não             |
 | Aplicação de vacinas |      -     |                              -                              | Não             |
 
-**Fluxos de exceção:
+**Fluxos de exceção:**
 
 **FE01 - Validação de preenchimento:**
 
-	Quando alguma informação recolhida é inválida, apresenta-se uma mensagem informando a ocorrência e reiniciando, assim, o caso de uso.
+Quando alguma informação recolhida é inválida, apresenta-se uma mensagem informando a ocorrência e reiniciando, assim, o caso de uso.
 
 **Pós-condições:**
 
