@@ -26,6 +26,8 @@
 
 [8. CASO DE USO UC08 - REALIZAR EXAME](#8-caso-de-uso-uc08---realizar-exame)
 
+[9. CASO DE USO UC09 - VISUALIZAR HISTÓRICO DE CONSULTAS]()
+
 ## **1. CASO DE USO UC01 - MANTER CLIENTE**
 
 **Descrição:**
@@ -429,7 +431,7 @@ Para realizar esse caso de uso, é necessário que o funcionário esteja devidam
 
 **Regras de Negócio:**
 
-**RN04 - Preenchimento de formulário e validação dos animais: **
+**RN04 - Preenchimento de formulário e validação dos animais:**
 
 A tabela a seguir apresenta os campos e suas respectivas validações.
 
@@ -450,3 +452,77 @@ Quando alguma informação recolhida é inválida, apresenta-se uma mensagem inf
 **Pós-condições:**
 
 É gerado um relatório da consulta.
+
+## **9. CASO DE USO UC09 - VISUALIZAR HISTÓRICO DE CONSULTAS**
+
+**Descrição:**
+O caso de uso permite uma visão de todas as consultas passadas de um animal e de seu cliente.
+
+**Ator principal:**
+
+Administrador e Funcionário.
+
+**Pré-condições:**
+
+Para realizar esse caso de uso, é necessário que o funcionário e/ou administrador esteja devidamente identificado.
+
+**Fluxo principal:**
+
+1. O ator seleciona a opção Visualizar Histórico de Consultas.
+2. São dadas duas opções, visualizar histórico de consultas de um cliente ou de um animal. 
+3. O ator seleciona a opção desejada. **(FA01)(FA02)**
+4. É apresentado o histórico de consultas.
+5.Caso de uso é encerrado.
+
+**Fluxos Alternativos:**
+
+**FA01 - Visualizar histórico de consultas de um cliente**
+
+1. É apresentado o formulário de preenchimento para buscar o cliente desejado. **(RN01)**
+2. O ator preenche um ou mais campos a sua escolha.
+3. O ator seleciona a opção Buscar.
+4. O sistema valida os campos. **(FE01)**
+5. O sistema exibe o resultado da busca.
+6. O ator seleciona a opção Histórico relacionado ao cliente buscado.
+
+**FA02 - Visualizar histórico de consultas de um animal**
+
+1. É apresentado o formulário de preenchimento para buscar o animal desejado. **(RN02)**
+2. O ator preenche um ou mais campos a sua escolha.
+3. O ator seleciona a opção Buscar.
+4. O sistema valida os campos. **(FE01)**
+5. O sistema exibe o resultado da busca.
+6. O ator seleciona a opção Histórico relacionado ao animal buscado.
+
+**Regras de Negócio:**
+
+**RN01 - Preenchimento de formulário e validação dos clientes:**
+
+A tabela a seguir apresenta os campos e suas respectivas validações.
+
+| Campo              | Formato                                                                         | Valores                   | Obrigatoriedade |
+|--------------------|---------------------------------------------------------------------------------|---------------------------|-----------------|
+| ID                 |                                        -                                        | Automático e não editável | Sim             |
+| Nome               |                                        -                                        |             -             | Sim             |
+| Telefone           |                                  (XX)XXXXX-XXXX                                 |             -             | Sim             |
+| E-mail             |                                  email@tal.com                                  |             -             | Sim             |
+| Data de Nascimento |                                    DD/MM/AAAA                                   |             -             | Sim             |
+| CPF                |                                  XXX.XXX.XXX-XX                                 |             -             | Sim             |
+| Endereço           | Tipo, Logradouro, Número e ComplementoBairro, CEP,  Cidade/Município/Localidade |             -             | Sim             |
+| 
+
+**RN02 -  Preenchimento de formulário e validação dos animais:**
+
+A tabela a seguir apresenta os campos e suas respectivas validações.
+
+| Campo | Formato | Valores                   | Obrigatoriedade |
+|-------|---------|---------------------------|-----------------|
+| ID    |    -    | Automático e não editável | Sim             |
+| Nome  |    -    |             -             | Sim             |
+| Raça  |    -    |             -             | Sim             |
+| Idade |    -    |             -             | Sim             |
+| Sexo  |    -    |             -             | Sim             |
+
+**Pós-condições:**
+
+Não se aplicam.
