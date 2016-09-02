@@ -22,6 +22,8 @@
 
 [6. CASO DE USO UC06 - DESMARCAR CONSULTA](#6-caso-de-uso-uc06---desmarcar-consulta)
 
+[7. CASO DE USO UC07 - REALIZAR CONSULTA]()
+
 ## **1. CASO DE USO UC01 - MANTER CLIENTE**
 
 **Descrição:**
@@ -353,4 +355,50 @@ Para realizar esse caso de uso, é necessário que o administrador esteja devida
 **Pós-condições:**
 
 A consulta desmarcada é removida da ordem cronológica apresentada pelo caso de uso Visualizar Consulta.
+
+# **7. CASO DE USO UC07 - REALIZAR CONSULTA**
+
+**Descrição:**
+
+Este caso de uso descreve como o funcionário será capaz de documentar o que foi realizado na consulta de maneira específica.
+
+**Ator principal:**
+
+Funcionário.
+
+**Pré-condições:**
+
+Para realizar esse caso de uso, é necessário que o funcionário esteja devidamente identificado e uma consulta deve estar marcada na data e no horário da realização do caso de uso.
+
+**Fluxo principal:**
+
+1. O ator seleciona a opção para realizar consulta.
+2. O ator descreve a queixa do cliente sobre o animal.
+3. Havendo necessidade de exames, o animal é encaminhado.**(PE01)**
+4. O ator descreve o tratamento prescrito.
+5. O sistema gera um relatório com o resumo da consulta e todos os serviços prestados ao animal. **(RN01)**
+6. O caso de uso é finalizado.
+
+**Pontos de Extensão:**
+
+**PE01 - Realizar exames**
+
+No passo 3 do fluxo principal, pode ser estendido o caso de uso “Realizar Exame” para que o funcionário realize algum exame clínico ou aplicação de vacinas.
+	
+**Regras de Negócio:**
+
+**RN01 - Relatório da consulta:**
+
+O relatório deve conter os seguintes itens:
+
+* Cliente
+* Animal
+* Queixa
+* Exames
+* Vacinas (se necessário)
+* Tratamento prescrito
+
+**Pós-condições:**
+
+Não se aplicam.
 
