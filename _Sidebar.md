@@ -16,7 +16,7 @@
 
 >>[Especificação Suplementar](https://github.com/gustavonascimento/pet-E-vet/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
->>[Diagrama de sequencia](https://github.com/gustavonascimento/pet-E-vet/wiki/Diagrama-de-Sequencia)
+>>[Diagrama de Sequência de Sistema](https://github.com/gustavonascimento/pet-E-vet/wiki/Diagrama-de-Sequencia-de-Sistema)
 
 >>[Contrato de Operações](https://github.com/gustavonascimento/pet-E-vet/wiki/Contrato-de-Operações)
 
