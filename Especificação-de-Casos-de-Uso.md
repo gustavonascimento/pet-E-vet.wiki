@@ -22,7 +22,7 @@
 
 [6. CASO DE USO UC06 - DESMARCAR CONSULTA](#6-caso-de-uso-uc06---desmarcar-consulta)
 
-[7. CASO DE USO UC07 - REALIZAR CONSULTA]()
+[7. CASO DE USO UC07 - REALIZAR CONSULTA](#7-caso-de-uso-uc07---realizar-consulta)
 
 [8. CASO DE USO UC08 - REALIZAR EXAME]()
 
