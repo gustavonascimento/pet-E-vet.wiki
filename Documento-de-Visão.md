@@ -139,7 +139,7 @@ O software será implementado via web, sendo portanto possível a utilização p
 Um software que permite a visualização e organização de dados, contendo ainda várias funções para serem utilizadas em cálculos, como por exemplo no cálculo do fluxo de caixa.
 
 ####3.6.2 VetWork
-Software para gestão de clínicas veterinárias desenvolvida pela Totvs, porém essa solução consiste em uma solução paga.
+Software para gestão de clínicas veterinárias desenvolvida pela Totvs, porém essa solução é paga.
 
 ##4. Visão Geral do Produto
 
