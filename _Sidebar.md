@@ -1,6 +1,8 @@
-[Folha de estilo](https://github.com/gustavonascimento/pet-E-vet/wiki/Folha-de-Estilo)
+
 
 >### Artefatos Produzidos
+
+>>[Folha de estilo](https://github.com/gustavonascimento/pet-E-vet/wiki/Folha-de-Estilo)
 
 >>[Plano da Iteração]()
 
@@ -17,6 +19,5 @@
 >>[Diagrama de sequencia](https://github.com/gustavonascimento/pet-E-vet/wiki/Diagrama-de-Sequencia)
 
 >>[Contrato de Operações](https://github.com/gustavonascimento/pet-E-vet/wiki/Contrato-de-Operações)
-
 
 
