@@ -18,6 +18,8 @@
 
 [4. CASO DE USO UC04 - VISUALIZAR CONSULTAS](#4caso-de-uso-uc04---visualizar-consultas)
 
+[5. CASO DE USO UC05 - MARCAR CONSULTA](#5caso-de-uso-uco05---marcar-consulta)
+
 ## **1. CASO DE USO UC01 - MANTER CLIENTE**
 
 **Descrição:**
@@ -298,3 +300,28 @@ No passo 4 do fluxo principal, pode ser estendido o caso de uso “Desmarcar Con
 **Pós-condições:**
 
 Não se aplicam.
+
+## **5.CASO DE USO UC05 - MARCAR CONSULTA**
+
+**Descrição:**
+
+Este caso de uso descreve como o proprietário será capaz de marcar consultas para os animais.
+
+**Ator principal:**
+
+Administrador.
+
+**Pré-condições:**
+
+Para realizar esse caso de uso, é necessário que o administrador esteja devidamente identificado. Além disso, deve haver um horário livre em uma data específica na ordem cronológica apresentada pelo caso de uso Visualizar Consulta.
+
+**Fluxo principal:**
+
+1. O administrador seleciona a opção Marcar Consulta.
+2. O administrador seleciona o cliente que deseja marcar a consulta.
+3. O administrador seleciona o animal que será atendido na consulta.
+4. O caso de uso é encerrado.
+
+**Pós-condições:**
+
+A consulta marcada entra na ordem cronológica apresentada pelo caso de uso Visualizar Consulta.
