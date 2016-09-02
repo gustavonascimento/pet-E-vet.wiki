@@ -1,18 +1,18 @@
 [Folha de estilo](https://github.com/gustavonascimento/pet-E-vet/wiki/Folha-de-Estilo)
 
-### Artefatos Produzidos
+>### Artefatos Produzidos
 
-[Plano da Iteração]()
+>>[Plano da Iteração]()
 
-[Glossário](https://github.com/gustavonascimento/pet-E-vet/wiki/Gloss%C3%A1rio)
+>>[Glossário](https://github.com/gustavonascimento/pet-E-vet/wiki/Gloss%C3%A1rio)
 
-[Regras de Negócio](https://github.com/gustavonascimento/pet-E-vet/wiki/Regras-de-Neg%C3%B3cio)
+>>[Regras de Negócio](https://github.com/gustavonascimento/pet-E-vet/wiki/Regras-de-Neg%C3%B3cio)
 
-[Documento de Visão](https://github.com/gustavonascimento/pet-E-vet/wiki/Documento-de-Vis%C3%A3o)
+>>[Documento de Visão](https://github.com/gustavonascimento/pet-E-vet/wiki/Documento-de-Vis%C3%A3o)
 
-[Especificação de Casos de Uso]()
+>>[Especificação de Casos de Uso]()
 
-[Especificação Suplementar](https://github.com/gustavonascimento/pet-E-vet/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
+>>[Especificação Suplementar](https://github.com/gustavonascimento/pet-E-vet/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
 
 
