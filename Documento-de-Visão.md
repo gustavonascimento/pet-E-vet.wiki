@@ -160,10 +160,7 @@ Por se tratar de um sistema web, algumas dependências devem ser atingidas para 
 O software Pet e-Vet consta com as seguintes funcionalidades:
 
 1. Gerenciamento de clientes: Esta funcionalidade permite a concepção e uma eventual edição dos clientes da clínica veterinária, para assim os animais podem ser atribuídos aos seus clientes.
-
 2. Gerenciamento de animais: Esta funcionalidade visa a concepção e manutenção dos animais, permitindo que eles possam dispor de consultas, vacinas e produtos específicos.
-
-3. 	Agendamento de horário: O sistema possui uma funcionalidade para atribuir consultas a horários livres da agenda de seus funcionários.
-
-4. 	Gerenciamento de produtos e serviços: Esta funcionalidade permite a concepção e manutenção dos preços e descrições dos produtos e serviços oferecidos pela VidaVet.
+3. Agendamento de horário: O sistema possui uma funcionalidade para atribuir consultas a horários livres da agenda de seus funcionários.
+4. Gerenciamento de produtos e serviços: Esta funcionalidade permite a concepção e manutenção dos preços e descrições dos produtos e serviços oferecidos pela VidaVet.
 
