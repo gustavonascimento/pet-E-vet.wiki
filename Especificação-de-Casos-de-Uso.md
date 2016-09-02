@@ -20,6 +20,8 @@
 
 [5. CASO DE USO UC05 - MARCAR CONSULTA](#5caso-de-uso-uc05---marcar-consulta)
 
+[6. CASO DE USO UC06 - DESMARCAR CONSULTA]()
+
 ## **1. CASO DE USO UC01 - MANTER CLIENTE**
 
 **Descrição:**
@@ -245,7 +247,7 @@ A tabela a seguir apresenta os campos e suas respectivas validações.
 
 Ao final do caso de uso, a lista de animais é alterada de acordo com a ação realizada.
 
-## **4.CASO DE USO UC04 - VISUALIZAR CONSULTAS**
+## **4. CASO DE USO UC04 - VISUALIZAR CONSULTAS**
 
 **Descrição:**
 
@@ -301,7 +303,7 @@ No passo 4 do fluxo principal, pode ser estendido o caso de uso “Desmarcar Con
 
 Não se aplicam.
 
-## **5.CASO DE USO UC05 - MARCAR CONSULTA**
+## **5. CASO DE USO UC05 - MARCAR CONSULTA**
 
 **Descrição:**
 
@@ -325,3 +327,30 @@ Para realizar esse caso de uso, é necessário que o administrador esteja devida
 **Pós-condições:**
 
 A consulta marcada entra na ordem cronológica apresentada pelo caso de uso Visualizar Consulta.
+
+## **6. CASO DE USO UC06 - DESMARCAR CONSULTA**
+
+**Descrição:**
+
+Este caso de uso descreve como o proprietário será capaz de desmarcar consultas para os animais.
+
+**Ator principal:**
+
+Administrador.
+
+**Pré-condições:**
+
+Para realizar esse caso de uso, é necessário que o administrador esteja devidamente identificado. Além disso, deve haver uma consulta previamente marcada visível na ordem cronológica apresentada pelo caso de uso Visualizar Consulta.
+
+**Fluxo Principal:**
+
+1. O administrador seleciona a consulta a qual será desmarcada.
+2. O administrador seleciona a opção Desmarcar Consulta.
+3. O administrador remove a consulta.
+4. O sistema salva as informações.
+5. O caso de uso é encerrado.
+
+**Pós-condições:**
+
+A consulta desmarcada é removida da ordem cronológica apresentada pelo caso de uso Visualizar Consulta.
+
