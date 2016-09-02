@@ -111,44 +111,44 @@ Para realizar esse caso de uso, é necessário que o administrador esteja devida
 
 **Fluxo principal:**
 
-1- O ator seleciona a opção Manter Funcionário.
-2- O sistema exibe a tela de Manter Funcionário.
-3- O administrador seleciona a opção desejada.(FA01)(FA02)(FA03)(FA04)
-4- O caso de uso é finalizado.
+1. O ator seleciona a opção Manter Funcionário.
+2. O sistema exibe a tela de Manter Funcionário.
+3. O administrador seleciona a opção desejada.**(FA01)(FA02)(FA03)(FA04)**
+4. O caso de uso é finalizado.
 
 **Fluxos Alternativos:**
 **FA01 - Cadastrar Funcionário:**
 
-1- No passo 3 do fluxo principal, o administrador seleciona a opção Cadastrar Funcionário.
-2- É apresentado ao administrador o formulário de preenchimento para cadastro de funcionários. (RN01)
-3- O administrador preenche os campos.
-4- O administrador confirma a inclusão.
-5- O sistema valida os campos. (FE01)
-6- O sistema salva as informações.
+1. No passo 3 do fluxo principal, o administrador seleciona a opção Cadastrar Funcionário.
+2. É apresentado ao administrador o formulário de preenchimento para cadastro de funcionários. **(RN01)**
+3. O administrador preenche os campos.
+4. O administrador confirma a inclusão.
+5. O sistema valida os campos. (FE01)
+6. O sistema salva as informações.
 
 **FA02 - Alterar Funcionário:**
 
-1- No passo 3 do fluxo principal, o administrador seleciona a opção Alterar Funcionário.
-2- O sistema realiza o fluxo (FA03)
-3- É apresentado ao administrador o formulário de preenchimento para alteração de funcionário. (RN01)
-4- O administrador preenche os campos.
-5- O administrador confima a alteração.
-6- O sistema valida os campos. (FE01)
-7- O sistema salva as informações.
+1. No passo 3 do fluxo principal, o administrador seleciona a opção Alterar Funcionário.
+2. O sistema realiza o fluxo **(FA03)**
+3. É apresentado ao administrador o formulário de preenchimento para alteração de funcionário. **(RN01)**
+4. O administrador preenche os campos.
+5. O administrador confima a alteração.
+6. O sistema valida os campos. **(FE01)**
+7. O sistema salva as informações.
 
 **FA03 - Buscar Funcionário:**
 
-1- No passo 3 do fluxo principal, o administrador seleciona a opção Buscar Funcionário.
-2- É apresentado ao administrador o formulário de preenchimento para busca de funcionário. (RN01)
-3- O administrador preenche um ou mais campos a sua escolha.
-4- O administrador seleciona a opção Buscar.
-5- O sistema valida os campos. (FE01)
-7- O sistema exibe o resultado da busca.
+1. No passo 3 do fluxo principal, o administrador seleciona a opção Buscar Funcionário.
+2. É apresentado ao administrador o formulário de preenchimento para busca de funcionário. **(RN01)**
+3. O administrador preenche um ou mais campos a sua escolha.
+4. O administrador seleciona a opção Buscar.
+5. O sistema valida os campos. **(FE01)**
+7. O sistema exibe o resultado da busca.
 
 **FA04 - Remover Funcionário:**
 
 1. No passo 3 do fluxo principal, o administrador seleciona a opção Remover Funcionário.
-2. O sistema realiza o fluxo (FA03)
+2. O sistema realiza o fluxo **(FA03)**
 3. O administrador confirma a remoção.
 4. O sistema salva as informações.
 
@@ -158,8 +158,7 @@ Para realizar esse caso de uso, é necessário que o administrador esteja devida
 Quando alguma informação recolhida é inválida, apresenta-se uma mensagem informando a ocorrência e reiniciando, assim, o caso de uso.
 
 **Regras de negócio:**
-
-RN02: Preenchimento de formulário e validação dos funcionários:
+**RN02: Preenchimento de formulário e validação dos funcionários:**
 
 A tabela a seguir apresenta os campos e suas respectivas validações.
 
