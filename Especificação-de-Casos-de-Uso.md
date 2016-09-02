@@ -24,6 +24,8 @@
 
 [7. CASO DE USO UC07 - REALIZAR CONSULTA]()
 
+[8. CASO DE USO UC08 - REALIZAR EXAME]()
+
 ## **1. CASO DE USO UC01 - MANTER CLIENTE**
 
 **Descrição:**
@@ -356,7 +358,7 @@ Para realizar esse caso de uso, é necessário que o administrador esteja devida
 
 A consulta desmarcada é removida da ordem cronológica apresentada pelo caso de uso Visualizar Consulta.
 
-# **7. CASO DE USO UC07 - REALIZAR CONSULTA**
+## **7. CASO DE USO UC07 - REALIZAR CONSULTA**
 
 **Descrição:**
 
@@ -402,3 +404,49 @@ O relatório deve conter os seguintes itens:
 
 Não se aplicam.
 
+## **8. CASO DE USO UC08 - REALIZAR EXAME**
+	
+**Descrição:**
+
+Este caso de uso descreve como o funcionário será capaz de documentar o que foi realizado nos exames.
+	
+**Ator principal:**
+
+Funcionário.
+
+**Pré-condições:**
+
+Para realizar esse caso de uso, é necessário que o funcionário esteja devidamente identificado.
+	
+**Fluxo principal:**
+
+1. O ator seleciona a opção de realizar exames.
+2. É apresentado ao ator o formulário de realização de exames.**(RN04)**
+3. O ator preenche o formulário.
+4. O sistema valida os campos.**(FE01)**
+5. O sistema salva as informações.
+6. O caso de uso é encerrado
+
+**Regras de Negócio:**
+
+**RN04 - Preenchimento de formulário e validação dos animais: **
+
+A tabela a seguir apresenta os campos e suas respectivas validações.
+
+| Campo                | Formato    | Valores                                                     | Obrigatoriedade |
+|----------------------|------------|-------------------------------------------------------------|-----------------|
+| Data                 | DD/MM/AAAA |                              -                              | Sim             |
+| Horário              |    HH:MM   |                              -                              | Sim             |
+| Exame clínico        |      -     | Temperatura, mucosa, frequência cardíaca/respiratória, etc. | Sim             |
+| Exame complementar   |      -     |           Hemograma, ultrassom, bioquímicos, etc.           | Não             |
+| Aplicação de vacinas |      -     |                              -                              | Não             |
+
+**Fluxos de exceção:
+
+**FE01 - Validação de preenchimento:**
+
+	Quando alguma informação recolhida é inválida, apresenta-se uma mensagem informando a ocorrência e reiniciando, assim, o caso de uso.
+
+**Pós-condições:**
+
+É gerado um relatório da consulta.
