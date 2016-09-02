@@ -16,7 +16,7 @@
 
 [3. CASO DE USO UC03 - MANTER ANIMAL](#3-caso-de-uso-uc03---manter-animal)
 
-[4. CASO DE USO UC04 - VISUALIZAR CONSULTAS]()
+[4. CASO DE USO UC04 - VISUALIZAR CONSULTAS](#4caso-de-uso-uc04---visualizar-consultas)
 
 ## **1. CASO DE USO UC01 - MANTER CLIENTE**
 
