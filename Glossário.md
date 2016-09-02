@@ -1,4 +1,4 @@
-##Documento de Visão
+##Glossário
 ##Versão <1.1>
 
 ###Histórico de Versões 
