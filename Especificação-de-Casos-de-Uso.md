@@ -24,6 +24,8 @@
 
 [2. CASO DE USO UC02 - MANTER FUNCIONÁRIO](#2-caso-de-uso-uc02---manter-funcion%C3%81rio)
 
+[3. CASO DE USO UC03 - MANTER ANIMAL]()
+
 ## **1. CASO DE USO UC01 - MANTER CLIENTE**
 
 **Descrição:**
@@ -185,3 +187,63 @@ A tabela a seguir apresenta os campos e suas respectivas validações.
 **Pós-condições:**
 
 Ao final do caso de uso, a lista de funcionários é alterada de acordo com a ação realizada.
+
+## **3. CASO DE USO UC03 - MANTER ANIMAL**
+
+**Descrição:**
+
+O sistema permitirá o cadastro e remoção de animais que são vinculados à um cliente.
+
+**Ator principal:**
+
+Administrador.
+
+**Pré-condições:**
+
+Para realizar esse caso de uso, é necessário que o administrador esteja devidamente identificado.
+
+**Fluxo principal:**
+1. O ator seleciona a opção Manter Animal.
+2. O sistema exibe a tela de Manter Animal.
+3. O administrador seleciona a opção desejada.**(FA01)(FA02)**
+4. O caso de uso é finalizado.
+
+**Fluxos alternativos:**
+
+**FA01 - Cadastrar Animal**
+1. No passo 3 do fluxo principal, o administrador seleciona a opção Cadastrar Animal.
+2. É apresentado ao administrador o formulário de preenchimento para cadastro de animais. **(RN03)**
+3. O administrador preenche os campos.
+4. O administrador confirma a inclusão.
+5. O sistema valida os campos. **(FE01)**
+6. O sistema salva as informações.
+
+**FA02- Remover Animal**
+1. No passo 3 do fluxo principal, o administrador seleciona a opção Remover Animal.
+2. É apresentado ao administrador a lista de animais vinculada ao cliente.
+3. O administrador seleciona o animal a ser removido.
+4. O sistema salva as informações.
+
+**Fluxos de exceção:**
+
+**FE01 - Validação de preenchimento:**
+
+Quando alguma informação recolhida é inválida, apresenta-se uma mensagem informando a ocorrência e reiniciando, assim, o caso de uso.
+
+**Regras de negócio:**
+
+**RN03: Preenchimento de formulário e validação dos animais:**
+
+A tabela a seguir apresenta os campos e suas respectivas validações.
+
+| Campo | Formato | Valores                   | Obrigatoriedade |
+|-------|---------|---------------------------|-----------------|
+| ID    |    -    | Automático e não editável | Sim             |
+| Nome  |    -    |             -             | Sim             |
+| Raça  |    -    |             -             | Sim             |
+| Idade |    -    |             -             | Sim             |
+| Sexo  |    -    |             -             | Sim             |
+
+**Pós-condições:**
+
+Ao final do caso de uso, a lista de animais é alterada de acordo com a ação realizada.
