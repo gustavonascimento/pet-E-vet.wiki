@@ -1,4 +1,4 @@
-##Folha de estilo
+##Diagrama de Classes
 ##Versão <1.0>
 
 ###Histórico de Versões 
