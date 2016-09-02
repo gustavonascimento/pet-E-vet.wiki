@@ -1,6 +1,6 @@
 
 
->### Artefatos Produzidos
+### Artefatos Produzidos
 
 >>[Folha de estilo](https://github.com/gustavonascimento/pet-E-vet/wiki/Folha-de-Estilo)
 
