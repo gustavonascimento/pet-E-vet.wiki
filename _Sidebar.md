@@ -18,6 +18,6 @@
 
 >>[Contrato de Operações](https://github.com/gustavonascimento/pet-E-vet/wiki/Contrato-de-Operações)
 
->> Gerência de Projeto
+>>### Gerência de Projeto
 
 >>[Plano da Iteração 1]()
