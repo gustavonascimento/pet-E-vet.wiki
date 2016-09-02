@@ -1,4 +1,4 @@
-# Diagramas de sequência
+# Diagramas de sequência do sistema
 
 ### Animal
 
