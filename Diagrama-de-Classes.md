@@ -11,4 +11,4 @@
 
 ### Versão 1.0
 
->![](https://postimg.org/image/672qrneht/)
+[![Diagrama de Classe 2.0.jpg](https://s16.postimg.org/iygwy5o9x/Diagrama_de_Classe_2_0.jpg)](https://postimg.org/image/672qrneht/)
