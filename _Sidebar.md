@@ -24,6 +24,6 @@
 
 >[Diagrama de Classes](https://github.com/gustavonascimento/pet-E-vet/wiki/Diagrama-de-Classes)
 
->### Gerência de Projeto
+### Gerência de Projeto
 
 >[Plano da Iteração 1]()
