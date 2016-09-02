@@ -168,4 +168,15 @@ Quando alguma informação recolhida é inválida, apresenta-se uma mensagem inf
 
 A tabela a seguir apresenta os campos e suas respectivas validações.
 
+| Campo      | Formato        | Valores                              | Obrigatoriedade |
+|------------|----------------|--------------------------------------|-----------------|
+| ID         |        -       |       Automático e não editável      | Sim             |
+| Nome       |        -       |                   -                  | Sim             |
+| Telefone   | (XX)XXXXX-XXXX |                   -                  | Sim             |
+| E-mail     |  email@tal.com |                   -                  | Sim             |
+| CPF        | XXX.XXX.XXX-XX |                   -                  | Sim             |
+| Atribuição |        -       | Médico(a) veterinário, Secretário(a) | Sim             |
 
+**Pós-condições:**
+
+Ao final do caso de uso, a lista de funcionários é alterada de acordo com a ação realizada.
