@@ -12,7 +12,7 @@
 
 >>[Diagrama de Casos de Uso](https://github.com/gustavonascimento/pet-E-vet/wiki/Diagrama-de-Casos-de-Uso)
 
->>[Especificação de Casos de Uso]()
+>>[Especificação de Casos de Uso](https://github.com/gustavonascimento/pet-E-vet/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
 
 >>[Especificação Suplementar](https://github.com/gustavonascimento/pet-E-vet/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
