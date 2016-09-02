@@ -26,7 +26,7 @@
 
 [8. CASO DE USO UC08 - REALIZAR EXAME](#8-caso-de-uso-uc08---realizar-exame)
 
-[9. CASO DE USO UC09 - VISUALIZAR HISTÓRICO DE CONSULTAS]()
+[9. CASO DE USO UC09 - VISUALIZAR HISTÓRICO DE CONSULTAS](#9-caso-de-uso-uc09---visualizar-hist%C3%93rico-de-consultas)
 
 ## **1. CASO DE USO UC01 - MANTER CLIENTE**
 
