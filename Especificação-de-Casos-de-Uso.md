@@ -193,6 +193,7 @@ Administrador.
 Para realizar esse caso de uso, é necessário que o administrador esteja devidamente identificado.
 
 **Fluxo principal:**
+
 1. O ator seleciona a opção Manter Animal.
 2. O sistema exibe a tela de Manter Animal.
 3. O administrador seleciona a opção desejada.**(FA01)(FA02)**
@@ -201,6 +202,7 @@ Para realizar esse caso de uso, é necessário que o administrador esteja devida
 **Fluxos alternativos:**
 
 **FA01 - Cadastrar Animal**
+
 1. No passo 3 do fluxo principal, o administrador seleciona a opção Cadastrar Animal.
 2. É apresentado ao administrador o formulário de preenchimento para cadastro de animais. **(RN03)**
 3. O administrador preenche os campos.
@@ -209,6 +211,7 @@ Para realizar esse caso de uso, é necessário que o administrador esteja devida
 6. O sistema salva as informações.
 
 **FA02- Remover Animal**
+
 1. No passo 3 do fluxo principal, o administrador seleciona a opção Remover Animal.
 2. É apresentado ao administrador a lista de animais vinculada ao cliente.
 3. O administrador seleciona o animal a ser removido.
