@@ -20,9 +20,9 @@
 
 ###Sumário
 
-[1. CASO DE USO UC01 - MANTER CLIENTE](#1-UC01)
+[1. CASO DE USO UC01 - MANTER CLIENTE](#1-caso-de-uso-uc01---manter-cliente)
 
-[2. CASO DE USO UC02 - MANTER FUNCIONÁRIO](#2-UC02)
+[2. CASO DE USO UC02 - MANTER FUNCIONÁRIO](#2-caso-de-uso-uc02---manter-funcion%C3%81rio)
 
 ## **1. CASO DE USO UC01 - MANTER CLIENTE**
 
