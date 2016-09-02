@@ -71,11 +71,13 @@ Para realizar esse caso de uso, é necessário que o administrador esteja devida
 6. O sistema exibe o resultado da busca.
 
 **Fluxos de exceção:**
+
 **FE01 - Validação de preenchimento:**
 
 Quando alguma informação recolhida é inválida, apresenta-se uma mensagem informando a ocorrência e reiniciando, assim, o caso de uso.
 
 **Regras de negócio:**
+
 **RN01: Preenchimento de formulário e validação dos clientes:**
 
 A tabela a seguir apresenta os campos e suas respectivas validações.
@@ -92,6 +94,7 @@ A tabela a seguir apresenta os campos e suas respectivas validações.
 | Animal             |                                        -                                        |             -             | Sim             |
 
 **Pós-condições:**
+
 Ao final do caso de uso, a lista de clientes é alterada de acordo com a ação realizada.
 
 
@@ -117,6 +120,7 @@ Para realizar esse caso de uso, é necessário que o administrador esteja devida
 4. O caso de uso é finalizado.
 
 **Fluxos Alternativos:**
+
 **FA01 - Cadastrar Funcionário:**
 
 1. No passo 3 do fluxo principal, o administrador seleciona a opção Cadastrar Funcionário.
@@ -153,11 +157,13 @@ Para realizar esse caso de uso, é necessário que o administrador esteja devida
 4. O sistema salva as informações.
 
 **Fluxos de exceção:**
+
 **FE01 - Validação de preenchimento:**
 
 Quando alguma informação recolhida é inválida, apresenta-se uma mensagem informando a ocorrência e reiniciando, assim, o caso de uso.
 
 **Regras de negócio:**
+
 **RN02: Preenchimento de formulário e validação dos funcionários:**
 
 A tabela a seguir apresenta os campos e suas respectivas validações.
