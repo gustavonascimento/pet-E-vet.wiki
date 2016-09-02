@@ -17,7 +17,7 @@ Pré-condições:
 * Um cliente deverá ter sido cadastrado, para ser atribuído um animal para o mesmo.
 
 Pós-condições:
-* Uma instância do animal é criada, com os atributos especificados pela sua regra de negócio. [RN]
+* Uma instância do animal é criada, com os atributos especificados pela sua regra de negócio.
 * A instância do animal é salva.
 
 
