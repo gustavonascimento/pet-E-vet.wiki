@@ -16,6 +16,8 @@
 
 >[Especificação Suplementar](https://github.com/gustavonascimento/pet-E-vet/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
+>[Modelo de Domínio](https://github.com/gustavonascimento/pet-E-vet/wiki/Modelo-de-Domínio)
+
 >[Diagrama de Sequência de Sistema](https://github.com/gustavonascimento/pet-E-vet/wiki/Diagrama-de-Sequencia-de-Sistema)
 
 >[Diagrama de Sequência](https://github.com/gustavonascimento/pet-E-vet/wiki/Diagrama-de-Sequência)
@@ -23,6 +25,7 @@
 >[Contrato de Operações](https://github.com/gustavonascimento/pet-E-vet/wiki/Contrato-de-Operações)
 
 >[Diagrama de Classes](https://github.com/gustavonascimento/pet-E-vet/wiki/Diagrama-de-Classes)
+
 
 ### Gerência de Projeto
 
