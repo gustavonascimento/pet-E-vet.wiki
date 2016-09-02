@@ -10,7 +10,7 @@
 
 >>[Documento de Visão](https://github.com/gustavonascimento/pet-E-vet/wiki/Documento-de-Vis%C3%A3o)
 
->>[Diagrama de Casos de Uso]()
+>>[Diagrama de Casos de Uso](https://github.com/gustavonascimento/pet-E-vet/wiki/Diagrama-de-Casos-de-Uso)
 
 >>[Especificação de Casos de Uso]()
 
