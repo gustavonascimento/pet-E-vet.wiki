@@ -119,7 +119,7 @@ O software será implementado via web, sendo portanto possível a utilização p
 
 | ID   | Necessidade                                                          | Prioridade | Preocupações                                                                                    | Solução Atual     | Soluções Propostas                                                                                                                   |
 |------|----------------------------------------------------------------------|------------|-------------------------------------------------------------------------------------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| NE01 | Controlar o horário das consultas e funcionários. disponíveis (PB01) | Alta       | Perda de confiabilidade na consultas marcadas                                                   | Agenda manuscrita | Um sistema capaz de marcar consultas e verificar quais funcionários estão disponíveis para realizá-las                               |
+| NE01 | Controlar o horário das consultas. (PB01) | Alta       | Perda de confiabilidade na consultas marcadas                                                   | Agenda manuscrita | Um sistema capaz de organizar as consultas marcadas.                               |
 | NE02 | Controlar perfis de clientes e de seus respectivos animais. (PB02)   | Alta       | Falta de controle de clientes, resultando em uma gestão não eficiente de clientes e pagamentos. | Agenda manuscrita | Um sistema capaz de cadastrar clientes e animais, vincular o animal ao seu cliente e identificar os débitos dos clientes.            |
 | NE03 | Controlar o custo dos,produtos e serviços oferecidos. (PB03)         | Alta       | A cobrança indevida de um produto ou serviço.                                                   | Agenda Manuscrita | Um sistema capaz de atribuir um preço aos produtos ou serviços oferecidos, além de vincular a cobrança à seu cliente correspondente. |
 
@@ -127,12 +127,11 @@ O software será implementado via web, sendo portanto possível a utilização p
 
 | ID   | Características                                                                            |
 |------|--------------------------------------------------------------------------------------------|
-| CA01 | O sistema será capaz de agendar consultas em um calendário. (NE01)                         |
-| CA02 | O sistema será capaz de atribuir um funcionário para determinada consulta agendada. (NE01) |
-| CA03 | O sistema será capaz de cadastrar clientes e seus respectivos animais. (NE02)              |
-| CA04 | O sistema será capaz de identificar os débitos de cada cliente. (NE02)                     |
-| CA05 | O sistema terá uma tabela de preços atribuídos a cada produto e serviço oferecido. (NE03)  |
-| CA06 | O sistema será capaz de atribuir uma cobrança pelo serviço prestado à um cliente. (NE03)   |
+| CA01 | O sistema será capaz de organizar as consultas oferecendo uma visão cronológicadas mesmas. (NE01)                         |
+| CA02 | O sistema será capaz de cadastrar funcionários, clientes e seus respectivos animais. (NE02)              |
+| CA03 | O sistema será capaz de identificar os débitos de cada cliente. (NE02)                     |
+| CA04 | O sistema terá uma tabela de preços atribuídos a cada produto e serviço oferecido. (NE03)  |
+| CA05 | O sistema será capaz de atribuir uma cobrança pelo serviço prestado à um cliente. (NE03)   |
 
 ###3.6 Alternativas e Concorrência
 
