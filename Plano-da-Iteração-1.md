@@ -12,5 +12,4 @@ O Pet e-Vet foi planejado de acordo com o processo unificado, RUP.
 
 ## 2. Cronograma
 
-[![Modelo de Domínio2.png](http://pasteboard.co/1CLSGihrK.png)]
-
+[Imgur](http://i.imgur.com/uEyDBgU.png)
