@@ -5,7 +5,7 @@
 | Data  | Versão | Descrição                       | Responsável    |
 |-------|--------|---------------------------------|----------------|
 | 12/08 | 1.0    | Concepção do documento          | Gustavo Moreira |
-| 12/08 | 1.1    | Desenvolvimento dos tópicos     | Rafael Rabetti |
+| 15/08 | 1.1    | Desenvolvimento dos tópicos     | Rafael Rabetti |
 
 ## 1. Objetivo
 
