@@ -4,6 +4,8 @@
 
 >[Folha de estilo](https://github.com/gustavonascimento/pet-E-vet/wiki/Folha-de-Estilo)
 
+### Concepção 
+
 >[Glossário](https://github.com/gustavonascimento/pet-E-vet/wiki/Gloss%C3%A1rio)
 
 >[Regras de Negócio](https://github.com/gustavonascimento/pet-E-vet/wiki/Regras-de-Neg%C3%B3cio)
@@ -15,6 +17,8 @@
 >[Especificação de Casos de Uso](https://github.com/gustavonascimento/pet-E-vet/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
 
 >[Especificação Suplementar](https://github.com/gustavonascimento/pet-E-vet/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
+
+### Elaboração
 
 >[Modelo de Domínio](https://github.com/gustavonascimento/pet-E-vet/wiki/Modelo-de-Domínio)
 
