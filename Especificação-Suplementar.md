@@ -20,7 +20,7 @@ Este documento se aplica ao sistema Pet e-Vet que será desenvolvido na discipli
 ## 2. Requisitos suplementares
 ***
 ### 2.1 Funcionalidade
-Vide documento Modelo de caso de uso
+Vide documento Especificação de Casos de Uso
 
 ### 2.2 Usabilidade
 Todos os usuário tenha conhecimento básico na utilização de navegadores web devem poder utilizar o sistema.
