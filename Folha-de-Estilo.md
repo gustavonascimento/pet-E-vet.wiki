@@ -7,6 +7,7 @@
 |-------|--------|---------------------------------|----------------|
 | 10/08 | 1.0    | Concepção do documento | Gustavo Moreira |
 | 11/08 | 1.1    | Desenvolvimento  dos tópicos  e finalização  | Gustavo Moreira |
+| 13/09 | 1.2    | Referências adicionadas  | Gustavo Moreira |
 
 ## 1. Introdução
 
