@@ -32,5 +32,7 @@ Pré-condições:
 * O animal que necessitar de exames, através da consulta.
 
 Pós-condições:
-* Uma instância de exame é criada e atribuida ao seu animal, com os atributos especificados pela sua regra de negócio. 
+* Foi criada uma instância _e_ de exames.
+* _e_ foi associada com o Animal corrente. 
+* Os atributos de _e_ foram iniciados
 * A instância do exame é salva.
