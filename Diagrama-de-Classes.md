@@ -11,7 +11,7 @@
 
 ### Versão 3.0
 
-[![Class Diagram 3.0.jpg](https://s22.postimg.org/9o54fgdnl/Class_Diagram_3_0.jpg)](https://postimg.org/image/tvik7rb4t/)
+[![Class Diagram3.0.png](https://s17.postimg.org/8mtzxyhnj/Class_Diagram3_0.png)](https://postimg.org/image/r2egvcvrv/)
 
 ### Versão 2.0
 
